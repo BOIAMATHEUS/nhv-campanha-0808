@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Plano da campanha 08.08 da NHV">
+<meta property="og:title" content="Campanha 08.08 · NHV">
+<meta property="og:description" content="Plano dos nove dias de agosto, calibrado com os pedidos reais da loja.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%88%3C/text%3E%3C/svg%3E">
+<title>Campanha 08.08 · NHV</title>
+<style>
+  :root{
+    --ground:#F0EEE9; --board:#F7F5F1; --card:#FFFFFF;
+    --ink:#1C1C1C; --ink-soft:#4A463F; --ink-faint:#6B665D;
+    --rule:#DFDBD3; --rule-soft:#EAE7E0;
+    --nude:#DCBFA7; --nude-mid:#CCA686; --nude-deep:#96654B;
+    --f1:#EADACB; --f1-fg:#1C1C1C; --f1-edge:#D9C2AC;
+    --f2:#73333F; --f2-fg:#F7EFE9; --f2-edge:#5E2733;
+    --f3:#1C1A17; --f3-fg:#F5F1E9; --f3-edge:#000000;
+    --bar:#B98A68; --bar-soft:#E2D3C4; --bar-peak:#73333F;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ground:#131210; --board:#1A1815; --card:#221F1B;
+      --ink:#F2EFE9; --ink-soft:#C7C1B6; --ink-faint:#948E84;
+      --rule:#35312B; --rule-soft:#2A2621;
+      --nude-deep:#D6A87F;
+      --f1:#3A322A; --f1-fg:#F0E6DA; --f1-edge:#4A4036;
+      --f2:#6B2F3A; --f2-fg:#F7EFE9; --f2-edge:#8A3E4C;
+      --f3:#0C0B0A; --f3-fg:#F5F1E9; --f3-edge:#2A2621;
+      --bar:#B98A68; --bar-soft:#332C26; --bar-peak:#C9707F;
+    }
+  }
+  :root[data-theme="dark"]{
+    --ground:#131210; --board:#1A1815; --card:#221F1B;
+    --ink:#F2EFE9; --ink-soft:#C7C1B6; --ink-faint:#948E84;
+    --rule:#35312B; --rule-soft:#2A2621; --nude-deep:#D6A87F;
+    --f1:#3A322A; --f1-fg:#F0E6DA; --f1-edge:#4A4036;
+    --f2:#6B2F3A; --f2-fg:#F7EFE9; --f2-edge:#8A3E4C;
+    --f3:#0C0B0A; --f3-fg:#F5F1E9; --f3-edge:#2A2621;
+    --bar:#B98A68; --bar-soft:#332C26; --bar-peak:#C9707F;
+  }
+  :root[data-theme="light"]{
+    --ground:#F0EEE9; --board:#F7F5F1; --card:#FFFFFF;
+    --ink:#1C1C1C; --ink-soft:#4A463F; --ink-faint:#6B665D;
+    --rule:#DFDBD3; --rule-soft:#EAE7E0; --nude-deep:#96654B;
+    --f1:#EADACB; --f1-fg:#1C1C1C; --f1-edge:#D9C2AC;
+    --f2:#73333F; --f2-fg:#F7EFE9; --f2-edge:#5E2733;
+    --f3:#1C1A17; --f3-fg:#F5F1E9; --f3-edge:#000000;
+    --bar:#B98A68; --bar-soft:#E2D3C4; --bar-peak:#73333F;
+  }
+
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--ground);color:var(--ink);
+    font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px;}
+  :focus-visible{outline:2px solid var(--nude-deep);outline-offset:3px;}
+
+  /* capa */
+  .cover{background:#191713;color:#F7F4EE;padding:56px 0 44px;}
+  .cover-row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:28px 48px;justify-content:space-between;}
+  .mark{font-size:11px;letter-spacing:.42em;text-transform:uppercase;color:#DCBFA7;font-weight:600;margin:0;}
+  .cover h1{font-size:clamp(2.8rem,8vw,5rem);line-height:.92;letter-spacing:-.04em;font-weight:700;margin:14px 0 0;}
+  .cover h1 em{font-style:normal;color:#D8B394;}
+  .cover .lede{margin:14px 0 0;max-width:46ch;font-size:1.02rem;color:#D6D0C5;}
+  .keys{display:flex;flex-wrap:wrap;gap:10px;}
+  .key{border:1px solid rgba(220,191,167,.34);padding:9px 14px;}
+  .key b{display:block;font-size:1.05rem;color:#F5F1E9;font-weight:700;letter-spacing:-.01em;}
+  .key span{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#C9A98D;}
+
+  /* abas */
+  .tabbar{position:sticky;top:0;z-index:30;background:var(--ground);border-bottom:1px solid var(--rule);}
+  .tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{appearance:none;background:none;border:0;cursor:pointer;font:inherit;font-size:.86rem;
+    font-weight:600;color:var(--ink-faint);padding:15px 14px 12px;white-space:nowrap;
+    border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .16s ease;}
+  .tab:first-child{padding-left:0;}
+  .tab:hover{color:var(--ink);}
+  .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink);}
+
+  .panel{padding:38px 0 96px;}
+  .panel[hidden]{display:none;}
+  @media (prefers-reduced-motion:no-preference){
+    .panel:not([hidden]){animation:rise .3s cubic-bezier(.16,.84,.44,1) both;}
+    @keyframes rise{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+  }
+
+  h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.1;letter-spacing:-.025em;font-weight:700;margin:0 0 8px;max-width:24ch;}
+  h3{font-size:.95rem;font-weight:700;letter-spacing:.02em;margin:38px 0 14px;text-transform:uppercase;color:var(--ink-faint);}
+  h4{font-size:1rem;font-weight:700;margin:0 0 6px;letter-spacing:-.008em;}
+  p{margin:0 0 14px;color:var(--ink-soft);max-width:70ch;}
+  p strong{color:var(--ink);font-weight:650;}
+  .sub{font-size:1.02rem;color:var(--ink);max-width:64ch;margin-bottom:22px;}
+  ul{margin:0 0 16px;padding-left:1.05em;color:var(--ink-soft);max-width:70ch;}
+  li{margin-bottom:7px;}
+  li strong{color:var(--ink);font-weight:650;}
+
+  /* grades */
+  .grid{display:grid;gap:14px;}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(232px,1fr));}
+  .g4{grid-template-columns:repeat(auto-fit,minmax(176px,1fr));}
+
+  .box{background:var(--card);border:1px solid var(--rule);padding:20px;}
+  .box p:last-child{margin-bottom:0;}
+  .box .t{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin:0 0 10px;}
+  .box .n{font-size:2rem;font-weight:700;letter-spacing:-.035em;line-height:1;font-variant-numeric:tabular-nums;margin:0;}
+  .box .n small{font-size:.8rem;font-weight:500;letter-spacing:0;color:var(--ink-faint);margin-left:5px;}
+  .box .c{font-size:.85rem;color:var(--ink-faint);margin:8px 0 0;}
+  .box.accent .n{color:var(--nude-deep);}
+  .box.dark{background:var(--f3);border-color:var(--f3-edge);color:var(--f3-fg);}
+  .box.dark .t,.box.dark .c{color:#B6AE9F;}
+  .box.dark .n{color:var(--f3-fg);}
+  .box.wine{background:var(--f2);border-color:var(--f2-edge);color:var(--f2-fg);}
+  .box.wine .t,.box.wine .c{color:#DCC3C6;}
+  .box.wine .n,.box.wine h4{color:var(--f2-fg);}
+  .box.wine p{color:#EBDCDD;}
+  .box.sand{background:var(--f1);border-color:var(--f1-edge);color:var(--f1-fg);}
+  .box.sand .t,.box.sand .c{color:#6E5B49;}
+  .box.sand p{color:#3B322A;}
+
+  /* barras */
+  .bars{background:var(--card);border:1px solid var(--rule);padding:20px;}
+  .bar{display:grid;grid-template-columns:46px 1fr 62px;gap:10px;align-items:center;margin-bottom:5px;}
+  .bar .lb{font-size:.78rem;color:var(--ink-faint);font-variant-numeric:tabular-nums;}
+  .bar .tr{background:var(--bar-soft);height:14px;position:relative;}
+  .bar .fl{background:var(--bar);height:100%;}
+  .bar.pk .fl{background:var(--bar-peak);}
+  .bar.pk .lb,.bar.pk .vl{color:var(--ink);font-weight:700;}
+  .bar .vl{font-size:.78rem;color:var(--ink-faint);text-align:right;font-variant-numeric:tabular-nums;}
+  .legend{display:flex;flex-wrap:wrap;gap:16px;margin:14px 0 0;font-size:.78rem;color:var(--ink-faint);}
+  .legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-2px;}
+
+  /* calendario board */
+  .board{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(214px,1fr));}
+  .dcard{border:1px solid var(--rule);padding:0;overflow:hidden;background:var(--card);display:flex;flex-direction:column;}
+  .dcard .hd{padding:14px 16px 12px;}
+  .dcard.s1 .hd{background:var(--f1);color:var(--f1-fg);}
+  .dcard.s2 .hd{background:var(--f2);color:var(--f2-fg);}
+  .dcard.s3 .hd{background:var(--f3);color:var(--f3-fg);}
+  .dcard .dt{font-size:1.5rem;font-weight:700;letter-spacing:-.03em;line-height:1;margin:0;font-variant-numeric:tabular-nums;}
+  .dcard .wd{font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin:5px 0 0;opacity:.8;}
+  .dcard .fs{font-size:11px;font-weight:700;letter-spacing:.04em;margin:9px 0 0;text-transform:uppercase;}
+  .dcard .bd{padding:12px 16px 16px;display:grid;gap:7px;}
+  .row{display:grid;grid-template-columns:52px 1fr;gap:9px;align-items:baseline;}
+  .row .h{font-size:.78rem;font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink);}
+  .row .d{font-size:.82rem;color:var(--ink-soft);line-height:1.35;}
+  .row.hot .d{color:var(--ink);font-weight:650;}
+  .row.hot .h{color:var(--nude-deep);}
+  .note{font-size:.78rem;color:var(--ink-faint);padding:0 16px 14px;margin:0;}
+
+  /* chips */
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;}
+  .chip{font-size:.8rem;border:1px solid var(--rule);background:var(--card);padding:6px 11px;color:var(--ink-soft);}
+  .chip b{color:var(--ink);font-weight:650;}
+
+  /* tabela enxuta */
+  .tw{overflow-x:auto;margin:0 0 16px;}
+  table{border-collapse:collapse;width:100%;min-width:440px;font-size:.9rem;background:var(--card);}
+  th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--rule-soft);font-variant-numeric:tabular-nums;vertical-align:top;}
+  th{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-faint);font-weight:700;background:var(--board);}
+  td.num,th.num{text-align:right;}
+  .lc{font-weight:650;color:var(--ink);}
+
+  /* citacao */
+  .quote{margin:24px 0;padding:20px 22px;background:var(--f3);color:var(--f3-fg);border:1px solid var(--f3-edge);}
+  .quote p{margin:0;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:1.1rem;line-height:1.45;color:var(--f3-fg);max-width:58ch;}
+
+  /* decisoes */
+  .ask{display:grid;grid-template-columns:104px 1fr;gap:16px;background:var(--card);border:1px solid var(--rule);padding:16px 18px;}
+  .ask .w{font-size:10px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--f2);padding-top:3px;}
+  .ask p{margin:0;font-size:.88rem;}
+
+  .foot{margin-top:52px;padding-top:20px;border-top:1px solid var(--rule);font-size:.8rem;color:var(--ink-faint);}
+  .foot p{max-width:none;color:var(--ink-faint);margin:0 0 5px;}
+
+  @media (max-width:640px){
+    .wrap{padding:0 18px;}
+    .cover{padding:44px 0 36px;}
+    .ask{grid-template-columns:1fr;gap:6px;}
+    .bar{grid-template-columns:42px 1fr 54px;}
+  }
+</style>
+</head>
+<body>
+
+
+<header class="cover">
+  <div class="wrap">
+    <div class="cover-row">
+      <div>
+        <p class="mark">NHV</p>
+        <h1>Campanha<br><em>08.08</em></h1>
+        <p class="lede">Plano dos nove dias de agosto, calibrado com os pedidos reais da loja no 07.07.</p>
+      </div>
+      <div class="keys">
+        <div class="key"><span>Período</span><b>01 a 09/08</b></div>
+        <div class="key"><span>Pico</span><b>Sáb 08 e dom 09</b></div>
+        <div class="key"><span>Live</span><b>15h, Dra. Julia</b></div>
+        <div class="key"><span>Fonte</span><b>Pedidos da loja</b></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="tabbar">
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="Seções do plano">
+      <button class="tab" role="tab" id="t-resumo" aria-controls="p-resumo" aria-selected="true">Resumo</button>
+      <button class="tab" role="tab" id="t-dados" aria-controls="p-dados" aria-selected="false" tabindex="-1">Dados</button>
+      <button class="tab" role="tab" id="t-estrategia" aria-controls="p-estrategia" aria-selected="false" tabindex="-1">Estratégia</button>
+      <button class="tab" role="tab" id="t-oferta" aria-controls="p-oferta" aria-selected="false" tabindex="-1">Oferta</button>
+      <button class="tab" role="tab" id="t-calendario" aria-controls="p-calendario" aria-selected="false" tabindex="-1">Calendário</button>
+      <button class="tab" role="tab" id="t-captacao" aria-controls="p-captacao" aria-selected="false" tabindex="-1">Captação e live</button>
+      <button class="tab" role="tab" id="t-lps" aria-controls="p-lps" aria-selected="false" tabindex="-1">Landing pages</button>
+      <button class="tab" role="tab" id="t-midia" aria-controls="p-midia" aria-selected="false" tabindex="-1">Mídia e decisões</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<!-- RESUMO -->
+<section class="panel" role="tabpanel" id="p-resumo" aria-labelledby="t-resumo">
+  <h2>O 07.07 foi melhor do que a gente achava</h2>
+  <p class="sub">Refeito com os pedidos reais da loja, não com o que o painel de anúncios atribui. O dia seguinte ao pico, que parecia ter desabado, foi o segundo melhor dia do mês.</p>
+
+  <div class="grid g4">
+    <div class="box"><p class="t">Dia normal</p><p class="n">78<small>pedidos</small></p><p class="c">R$17,3 mil por dia</p></div>
+    <div class="box accent"><p class="t">Sáb, dia D 07/07</p><p class="n">240<small>pedidos</small></p><p class="c">R$50,9 mil · 3,1x</p></div>
+    <div class="box accent"><p class="t">Dia seguinte 08/07</p><p class="n">161<small>pedidos</small></p><p class="c">R$31,8 mil · 2,1x</p></div>
+    <div class="box"><p class="t">Janela da live</p><p class="n">25<small>% do dia</small></p><p class="c">igual nas duas lives</p></div>
+  </div>
+
+  <h3>As três verdades do documento</h3>
+  <div class="grid g3">
+    <div class="box sand">
+      <h4>O pico é de dois dias</h4>
+      <p>A página da ressaca manteve a oferta aberta no dia 08 e fez 161 pedidos. Somados, os dois dias deram 401 pedidos e R$82,7 mil contra ~156 e ~R$34,7 mil de dois dias normais.</p>
+    </div>
+    <div class="box wine">
+      <h4>A live vende muito</h4>
+      <p>Um quarto das vendas do dia sai na janela dela, medido igual nas duas lives de julho. Em agosto ela vai das 19h para as 15h, porque no sábado a tarde vende mais que a noite.</p>
+    </div>
+    <div class="box dark">
+      <h4>O painel de anúncios engana</h4>
+      <p>No dia 08/07 ele mostrou 26 pedidos quando a loja fez 161. Errou 84% justamente no dia em que decisões de verba estavam sendo tomadas.</p>
+    </div>
+  </div>
+
+  <h3>O que muda no 08.08</h3>
+  <div class="chips">
+    <span class="chip"><b>Dois dias de pico</b> planejados, com domingo no lugar da quarta</span>
+    <span class="chip"><b>Oferta abre 00h01</b>, não 9h</span>
+    <span class="chip"><b>Live às 15h</b>, com sete horas de pista depois</span>
+    <span class="chip"><b>Cupom de venda na live</b>, o de julho era prêmio</span>
+    <span class="chip"><b>Acompanhamento pela loja</b>, em tempo real</span>
+    <span class="chip"><b>Plano para a Graciele</b>, um quarto da receita</span>
+  </div>
+
+  <div class="quote">
+    <p>Em julho, a decisão de mídia do dia mais importante foi tomada olhando um número 84% errado. Corrigir a fonte vale mais do que qualquer ponto extra de desconto.</p>
+  </div>
+</section>
+
+<!-- DADOS -->
+<section class="panel" role="tabpanel" id="p-dados" aria-labelledby="t-dados" hidden>
+  <h2>O que os pedidos reais dizem</h2>
+  <p class="sub">4.823 pedidos reais entre 31/05 e 25/07, mais o recorte hora a hora dos dois dias de live.</p>
+
+  <h3>O painel engana, e engana de forma desigual</h3>
+  <div class="grid g2">
+    <div class="box"><p class="t">07/07, o dia D</p><p class="n">240<small>reais</small></p><p class="c">o painel atribuiu 207, ou seja 86% do real</p></div>
+    <div class="box dark"><p class="t">08/07, a ressaca</p><p class="n">161<small>reais</small></p><p class="c">o painel atribuiu 26, ou seja 16% do real</p></div>
+  </div>
+  <p>No dia do pico a atribuição funciona razoavelmente. No dia seguinte ela colapsa, porque a venda passa a vir de CRM, orgânico e da página da ressaca, e nada disso volta como clique em anúncio.</p>
+
+  <h3>O pico é de dois dias, e o terceiro já é normal</h3>
+  <div class="bars">
+    <div class="bar"><span class="lb">Base</span><span class="tr"><span class="fl" style="width:32.5%"></span></span><span class="vl">78</span></div>
+    <div class="bar pk"><span class="lb">07/07</span><span class="tr"><span class="fl" style="width:100%"></span></span><span class="vl">240</span></div>
+    <div class="bar pk"><span class="lb">08/07</span><span class="tr"><span class="fl" style="width:67.1%"></span></span><span class="vl">161</span></div>
+    <div class="bar"><span class="lb">09/07</span><span class="tr"><span class="fl" style="width:35%"></span></span><span class="vl">84</span></div>
+    <div class="bar"><span class="lb">10/07</span><span class="tr"><span class="fl" style="width:22.9%"></span></span><span class="vl">55</span></div>
+    <p class="note" style="padding:12px 0 0">Incremento limpo dos dois dias: +245 pedidos e +R$48 mil. A campanha não cobrou nada de volta.</p>
+  </div>
+
+  <h3>A curva real do dia D, hora a hora</h3>
+  <div class="bars">
+    <div class="bar"><span class="lb">00h</span><span class="tr"><span class="fl" style="width:5.4%"></span></span><span class="vl">2</span></div>
+    <div class="bar"><span class="lb">05h</span><span class="tr"><span class="fl" style="width:2.7%"></span></span><span class="vl">1</span></div>
+    <div class="bar"><span class="lb">08h</span><span class="tr"><span class="fl" style="width:5.4%"></span></span><span class="vl">2</span></div>
+    <div class="bar"><span class="lb">09h</span><span class="tr"><span class="fl" style="width:51.4%"></span></span><span class="vl">19</span></div>
+    <div class="bar"><span class="lb">10h</span><span class="tr"><span class="fl" style="width:29.7%"></span></span><span class="vl">11</span></div>
+    <div class="bar pk"><span class="lb">11h</span><span class="tr"><span class="fl" style="width:100%"></span></span><span class="vl">37</span></div>
+    <div class="bar"><span class="lb">12h</span><span class="tr"><span class="fl" style="width:29.7%"></span></span><span class="vl">11</span></div>
+    <div class="bar"><span class="lb">13h</span><span class="tr"><span class="fl" style="width:35.1%"></span></span><span class="vl">13</span></div>
+    <div class="bar"><span class="lb">14h</span><span class="tr"><span class="fl" style="width:37.8%"></span></span><span class="vl">14</span></div>
+    <div class="bar"><span class="lb">15h</span><span class="tr"><span class="fl" style="width:29.7%"></span></span><span class="vl">11</span></div>
+    <div class="bar"><span class="lb">16h</span><span class="tr"><span class="fl" style="width:37.8%"></span></span><span class="vl">14</span></div>
+    <div class="bar"><span class="lb">17h</span><span class="tr"><span class="fl" style="width:27%"></span></span><span class="vl">10</span></div>
+    <div class="bar"><span class="lb">18h</span><span class="tr"><span class="fl" style="width:35.1%"></span></span><span class="vl">13</span></div>
+    <div class="bar"><span class="lb">19h</span><span class="tr"><span class="fl" style="width:32.4%"></span></span><span class="vl">12</span></div>
+    <div class="bar pk"><span class="lb">20h</span><span class="tr"><span class="fl" style="width:81.1%"></span></span><span class="vl">30</span></div>
+    <div class="bar"><span class="lb">21h</span><span class="tr"><span class="fl" style="width:45.9%"></span></span><span class="vl">17</span></div>
+    <div class="bar"><span class="lb">22h</span><span class="tr"><span class="fl" style="width:35.1%"></span></span><span class="vl">13</span></div>
+    <div class="bar"><span class="lb">23h</span><span class="tr"><span class="fl" style="width:21.6%"></span></span><span class="vl">8</span></div>
+    <div class="legend"><span><i style="background:var(--bar-peak)"></i>os dois picos do dia</span><span><i style="background:var(--bar)"></i>demais horas</span></div>
+  </div>
+  <p>O dia teve dois picos, não um: a abertura da manhã e a live. Das 0h às 8h saíram 7 pedidos, porque a oferta só abriu às 9h.</p>
+
+  <h3>A live vale um quarto do dia</h3>
+  <div class="grid g3">
+    <div class="box wine"><p class="t">Live 07/07</p><p class="n">24,6%</p><p class="c">59 pedidos na janela, pico às 20h</p></div>
+    <div class="box wine"><p class="t">Live 21/07</p><p class="n">24,7%</p><p class="c">23 pedidos na janela, pico às 20h</p></div>
+    <div class="box"><p class="t">Fim de tarde comum</p><p class="n">17,3%</p><p class="c">mesma faixa, sem live</p></div>
+  </div>
+  <p>O número é praticamente idêntico nas duas lives, o que torna isso uma régua e não coincidência.</p>
+
+  <h3>O sábado tem curva própria, por isso a live vai para as 15h</h3>
+  <div class="bars">
+    <div class="bar"><span class="lb">07h</span><span class="tr"><span class="fl" style="width:28.6%"></span></span><span class="vl">3,4%</span></div>
+    <div class="bar"><span class="lb">08h</span><span class="tr"><span class="fl" style="width:37.8%"></span></span><span class="vl">4,5%</span></div>
+    <div class="bar pk"><span class="lb">09h</span><span class="tr"><span class="fl" style="width:100%"></span></span><span class="vl">11,9%</span></div>
+    <div class="bar"><span class="lb">10h</span><span class="tr"><span class="fl" style="width:64.7%"></span></span><span class="vl">7,7%</span></div>
+    <div class="bar"><span class="lb">11h</span><span class="tr"><span class="fl" style="width:68.9%"></span></span><span class="vl">8,2%</span></div>
+    <div class="bar"><span class="lb">12h</span><span class="tr"><span class="fl" style="width:59.7%"></span></span><span class="vl">7,1%</span></div>
+    <div class="bar"><span class="lb">13h</span><span class="tr"><span class="fl" style="width:54.6%"></span></span><span class="vl">6,5%</span></div>
+    <div class="bar"><span class="lb">14h</span><span class="tr"><span class="fl" style="width:43.7%"></span></span><span class="vl">5,2%</span></div>
+    <div class="bar pk"><span class="lb">15h</span><span class="tr"><span class="fl" style="width:58%"></span></span><span class="vl">6,9%</span></div>
+    <div class="bar pk"><span class="lb">16h</span><span class="tr"><span class="fl" style="width:52.1%"></span></span><span class="vl">6,2%</span></div>
+    <div class="bar pk"><span class="lb">17h</span><span class="tr"><span class="fl" style="width:40.3%"></span></span><span class="vl">4,8%</span></div>
+    <div class="bar"><span class="lb">18h</span><span class="tr"><span class="fl" style="width:31.1%"></span></span><span class="vl">3,7%</span></div>
+    <div class="bar"><span class="lb">19h</span><span class="tr"><span class="fl" style="width:47.1%"></span></span><span class="vl">5,6%</span></div>
+    <div class="bar"><span class="lb">20h</span><span class="tr"><span class="fl" style="width:41.2%"></span></span><span class="vl">4,9%</span></div>
+    <div class="bar"><span class="lb">21h</span><span class="tr"><span class="fl" style="width:35.3%"></span></span><span class="vl">4,2%</span></div>
+    <div class="bar"><span class="lb">22h</span><span class="tr"><span class="fl" style="width:16.8%"></span></span><span class="vl">2,0%</span></div>
+    <div class="bar"><span class="lb">23h</span><span class="tr"><span class="fl" style="width:23.5%"></span></span><span class="vl">2,8%</span></div>
+    <div class="legend"><span><i style="background:var(--bar-peak)"></i>maior hora e a nova janela da live</span></div>
+  </div>
+  <div class="grid g3">
+    <div class="box sand"><h4>A tarde é maior que a noite</h4><p>15h às 17h somam 17,9% do sábado. 19h às 21h somam 14,7%.</p></div>
+    <div class="box sand"><h4>A noite de sábado some</h4><p>22h cai para 2,0%, o pior 22h de qualquer dia da semana.</p></div>
+    <div class="box sand"><h4>Sete horas de pista</h4><p>Live às 15h deixa a noite inteira para converter. Às 19h sobrariam três horas, as mais fracas.</p></div>
+  </div>
+
+  <h3>Dia da semana, medianas reais de oito semanas</h3>
+  <div class="bars">
+    <div class="bar pk"><span class="lb">Dom</span><span class="tr"><span class="fl" style="width:100%"></span></span><span class="vl">85</span></div>
+    <div class="bar"><span class="lb">Ter</span><span class="tr"><span class="fl" style="width:95.3%"></span></span><span class="vl">81</span></div>
+    <div class="bar pk"><span class="lb">Sáb</span><span class="tr"><span class="fl" style="width:94.1%"></span></span><span class="vl">80</span></div>
+    <div class="bar"><span class="lb">Seg</span><span class="tr"><span class="fl" style="width:91.8%"></span></span><span class="vl">78</span></div>
+    <div class="bar"><span class="lb">Sex</span><span class="tr"><span class="fl" style="width:88.2%"></span></span><span class="vl">75</span></div>
+    <div class="bar"><span class="lb">Qui</span><span class="tr"><span class="fl" style="width:85.9%"></span></span><span class="vl">73</span></div>
+    <div class="bar"><span class="lb">Qua</span><span class="tr"><span class="fl" style="width:84.7%"></span></span><span class="vl">72</span></div>
+    <div class="legend"><span><i style="background:var(--bar-peak)"></i>os dois dias da campanha</span></div>
+  </div>
+  <p>O par sábado mais domingo é melhor que o par terça mais quarta que julho pegou. O segundo dia, que em julho caiu no pior dia da semana e ainda fez 161 pedidos, agora cai no melhor.</p>
+
+  <h3>De onde vem a venda, 01 a 12 de julho</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Origem</th><th class="num">Pedidos</th><th class="num">Receita</th></tr></thead>
+      <tbody>
+        <tr><td class="lc">Sem cupom</td><td class="num">408</td><td class="num">R$93.095</td></tr>
+        <tr><td class="lc">GRACIELE</td><td class="num">298</td><td class="num">R$66.971</td></tr>
+        <tr><td class="lc">NHV0707, o da campanha</td><td class="num">117</td><td class="num">R$21.526</td></tr>
+        <tr><td class="lc">JULHO20</td><td class="num">69</td><td class="num">R$15.549</td></tr>
+        <tr><td class="lc">24NEWHAIR</td><td class="num">60</td><td class="num">R$12.286</td></tr>
+        <tr><td class="lc">100LIVE77, o da live</td><td class="num">6</td><td class="num">R$308</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="grid g2">
+    <div class="box accent"><h4>A Graciele é um quarto da receita</h4><p>298 pedidos e R$67 mil em doze dias, sozinha. É o maior canal isolado da operação e não aparecia em nenhum lugar do plano.</p></div>
+    <div class="box"><h4>A live vendeu sem mecanismo</h4><p>O cupom dela era prêmio de 100%, usado seis vezes. Aquela janela de 25% do dia foi vendida sem oferta própria e sem forma de medir.</p></div>
+  </div>
+</section>
+
+<!-- ESTRATÉGIA -->
+<section class="panel" role="tabpanel" id="p-estrategia" aria-labelledby="t-estrategia" hidden>
+  <h2>A estratégia, destrinchada</h2>
+  <p class="sub">Concentrar em dois dias a demanda que a base já tem, sem destruir os dias em volta. Julho provou a tese; agosto muda a execução.</p>
+
+  <h3>As cinco fases</h3>
+  <div class="grid g3">
+    <div class="box sand">
+      <p class="t">01 a 04/08</p><h4>Aquecimento</h4>
+      <p>Transformar audiência difusa em lista nomeada. Não se vende nada. Aquecendo antes, o dia D vira colheita em vez de convencimento pago.</p>
+    </div>
+    <div class="box wine">
+      <p class="t">05 e 06/08</p><h4>Pré-venda VIP</h4>
+      <p>Caixa antecipado, prova social para o dia D e ensaio geral de oferta, link e checkout. Se algo quebra, quebra na quarta. É a única fase sem precedente em julho.</p>
+    </div>
+    <div class="box wine">
+      <p class="t">07/08</p><h4>Véspera</h4>
+      <p>A loja segue com a oferta normal dela; a campanha é que não abre o preço do 08.08. Os quatro disparos falam de data, live e do que vai custar quanto.</p>
+    </div>
+    <div class="box dark">
+      <p class="t">08/08</p><h4>Dia D</h4>
+      <p>Oferta às 00h01, oito disparos, live às 15h como segundo pico e a noite inteira como pista até o prazo.</p>
+    </div>
+    <div class="box dark">
+      <p class="t">09/08</p><h4>Segundo dia</h4>
+      <p>Não é ressaca, é continuação. Em julho fez 161 pedidos com a oferta aberta. Agora cai num domingo, o melhor dia da semana.</p>
+    </div>
+    <div class="box">
+      <p class="t">10/08</p><h4>Volta ao normal</h4>
+      <p>Oferta padrão e verba de base. Em julho o terceiro dia já estava normalizado, sem queda nenhuma.</p>
+    </div>
+  </div>
+
+  <h3>As cinco decisões estruturais</h3>
+  <div class="grid g2">
+    <div class="box"><h4>Escada, não desconto único</h4><p>Três degraus lado a lado fazem comparar entre eles, em vez de comparar comprar contra não comprar. O ticket de julho se manteve mesmo com desconto profundo.</p></div>
+    <div class="box"><h4>O segundo dia mantém o preço</h4><p>Era outra a recomendação inicial. Em julho a página da ressaca manteve o cupom do dia D e fez 161 pedidos. O que muda é só a camada exclusiva do sábado.</p></div>
+    <div class="box"><h4>Escassez de tempo, não de estoque</h4><p>Prometer últimas unidades sem controle real queima credibilidade com uma base que compra todo mês.</p></div>
+    <div class="box"><h4>Nada novo entra no dia D</h4><p>Anúncio sem histórico não recebe entrega no dia em que o leilão está mais caro. Tudo que for novo sobe até 05/08.</p></div>
+    <div class="box dark"><h4>A fonte de verdade é a loja</h4><p>Durante os dois dias, nenhuma decisão de verba sai do painel de anúncios. Ele errou 84% no dia 08 de julho.</p></div>
+  </div>
+
+  <h3>O que não fazer</h3>
+  <ul>
+    <li>Não testar criativo, página ou checkout no dia D. Teste é antes.</li>
+    <li>Não anunciar de manhã que a live terá cupom exclusivo, senão a manhã, que vale 28% das vendas do sábado, para de comprar e espera.</li>
+    <li>Não cortar verba no domingo. É o melhor dia da semana e o segundo dia da campanha.</li>
+    <li>Não subir dezenas de criativos novos na semana. A conta já sabe quais são os campeões.</li>
+    <li>Não deixar a campanha de audiência da live para montar no dia, como aconteceu em julho.</li>
+    <li>Não usar cupom de 100% como mecanismo da live. Prêmio é prêmio, oferta é oferta.</li>
+  </ul>
+
+  <h3>Oportunidades que dá para implementar</h3>
+  <div class="grid g3">
+    <div class="box"><h4>Recuperação em 15 minutos</h4><p>Mensagem automática 15 minutos depois do checkout iniciado, com o link já com desconto. O recurso mais barato do dia.</p></div>
+    <div class="box"><h4>Upgrade no carrinho</h4><p>Quem escolhe 90 dias vê a oferta de subir para 180 pagando a diferença.</p></div>
+    <div class="box"><h4>Carrinho pré-montado na sexta</h4><p>O disparo das 15h manda montar o carrinho. À meia-noite o preço cai sozinho, e isso alimenta a janela que ficou vazia em julho.</p></div>
+    <div class="box"><h4>Olho no checkout durante a live</h4><p>Uma pessoa acompanhando o funil ao vivo, pronta para avisar se cupom ou pagamento travar.</p></div>
+    <div class="box"><h4>Painel do dia pela loja</h4><p>Pedidos por hora em tempo real durante os dias 08 e 09, com o painel de anúncios como referência secundária.</p></div>
+    <div class="box"><h4>Contador de pedidos na página</h4><p>Prova social ao vivo alimentada pelo número real. Funciona melhor à tarde.</p></div>
+    <div class="box"><h4>Link curto único</h4><p>Todas as peças apontam para o mesmo link. Se o destino mudar no meio do dia, muda num lugar só.</p></div>
+    <div class="box"><h4>Pop-up de saída no aquecimento</h4><p>Quem vai sair sem comprar recebe o convite do VIP em vez de um desconto imediato.</p></div>
+    <div class="box"><h4>Aviso de próxima data</h4><p>No fim do dia 09, quem não comprou entra numa lista de aviso. É a semente de setembro.</p></div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="panel" role="tabpanel" id="p-oferta" aria-labelledby="t-oferta" hidden>
+  <h2>A mesma escada do 07.07, validada com 401 pedidos</h2>
+  <p class="sub">Contando os dois dias, essa escada já vendeu 401 vezes. É a variável mais testada da campanha e a recomendação é não mexer nela.</p>
+
+  <div class="grid g3">
+    <div class="box"><p class="t">30 dias · 1 pote</p><p class="n">R$86,16</p><p class="c">de R$149,90 · 42% OFF</p></div>
+    <div class="box"><p class="t">90 dias · 3 potes</p><p class="n">R$183,76</p><p class="c">de R$349,90 · 47% OFF · R$2,04/dia</p></div>
+    <div class="box dark"><p class="t">180 dias · ciclo completo</p><p class="n">R$278,16</p><p class="c">de R$599,90 · 54% OFF · R$1,54/dia</p></div>
+  </div>
+
+  <h3>As três camadas da oferta</h3>
+  <p>Separar isso evita prometer como novidade algo que já existe todo dia.</p>
+  <div class="grid g3">
+    <div class="box">
+      <p class="t">Sempre no ar</p><h4>Oferta padrão da loja</h4>
+      <p>Frete grátis, kit de autocuidado com touca e escova, garantia de 90 dias. Vale todo dia, inclusive no domingo.</p>
+    </div>
+    <div class="box dark">
+      <p class="t">Só no dia 08</p><h4>Camada da campanha</h4>
+      <p>Brinde exclusivo do 08.08, direito ao sorteio do secador, bônus dos primeiros 50 pedidos na live e o cupom da live. É essa camada, e só ela, que faz o sábado ser o melhor momento.</p>
+    </div>
+    <div class="box wine">
+      <p class="t">Só em 05 e 06</p><h4>Camada do VIP</h4>
+      <p>Um item exclusivo do grupo, que não pode aparecer no dia D. Como o preço do VIP é igual ao do dia D, é esse item que sustenta comprar na quarta.</p>
+    </div>
+  </div>
+
+  <h3>Cupons na Shopify, sem combinação entre eles</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Cupom</th><th>Público</th><th>Janela</th></tr></thead>
+      <tbody>
+        <tr><td class="lc">VIP0808</td><td>Grupo VIP</td><td>05/08 00h a 06/08 23h59</td></tr>
+        <tr><td class="lc">OITO8</td><td>Base geral</td><td>08/08 00h01 a 23h59</td></tr>
+        <tr><td class="lc">LIVE0808</td><td>Audiência da live</td><td>08/08 15h a 23h59</td></tr>
+        <tr><td class="lc">REABRIU</td><td>Segundo dia</td><td>09/08, 24 horas</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p><strong>O cupom da live precisa ser de venda.</strong> Em julho era prêmio de 100%, usado seis vezes. Com mecanismo real, a janela de 25% do dia passa a render mais e vira medível. Todo link entrega o desconto já aplicado, nenhuma peça pede para digitar cupom.</p>
+
+  <h3>O conceito</h3>
+  <div class="quote">
+    <p>Cabelo bom não é sorte, é ciclo. 08.08, comece o seu.</p>
+  </div>
+  <p>O 8 deitado é o símbolo do infinito, e o infinito é o ciclo capilar completo, que é exatamente o protocolo de 180 dias, o degrau com o maior desconto. O tema é a data, a verdade do produto e a resposta à objeção principal ao mesmo tempo: quem já tentou de tudo não falhou por culpa própria, falhou porque o ciclo foi interrompido no meio.</p>
+</section>
+
+<!-- CALENDÁRIO -->
+<section class="panel" role="tabpanel" id="p-calendario" aria-labelledby="t-calendario" hidden>
+  <h2>Os nove dias</h2>
+  <p class="sub">Quatro disparos por dia às 08h45, 12h45, 15h00 e 19h50, tirados da curva real. Os dois dias de pico têm grade própria.</p>
+  <div class="chips">
+    <span class="chip"><i style="display:inline-block;width:10px;height:10px;background:var(--f1);margin-right:6px;vertical-align:-1px"></i>Aquecimento</span>
+    <span class="chip"><i style="display:inline-block;width:10px;height:10px;background:var(--f2);margin-right:6px;vertical-align:-1px"></i>VIP e véspera</span>
+    <span class="chip"><i style="display:inline-block;width:10px;height:10px;background:var(--f3);margin-right:6px;vertical-align:-1px"></i>Dias de pico</span>
+  </div>
+
+  <div class="board">
+    <div class="dcard s1">
+      <div class="hd"><p class="dt">01/08</p><p class="wd">Sábado</p><p class="fs">Aquecimento</p></div>
+      <div class="bd">
+        <div class="row"><span class="h">08h45</span><span class="d">Save the date, faltam 7 dias</span></div>
+        <div class="row"><span class="h">12h45</span><span class="d">Até 54% OFF, e acaba em 24 horas</span></div>
+        <div class="row"><span class="h">15h00</span><span class="d">Convite para o grupo VIP</span></div>
+        <div class="row"><span class="h">19h50</span><span class="d">Prova social, sem oferta</span></div>
+      </div>
+    </div>
+
+    <div class="dcard s1">
+      <div class="hd"><p class="dt">02/08</p><p class="wd">Domingo</p><p class="fs">Aquecimento</p></div>
+      <div class="bd">
+        <div class="row"><span class="h">08h45</span><span class="d">Save the date, faltam 6 dias</span></div>
+        <div class="row"><span class="h">12h45</span><span class="d">O que o grupo VIP recebe</span></div>
+        <div class="row hot"><span class="h">15h00</span><span class="d">Maior push de VIP da semana</span></div>
+        <div class="row"><span class="h">19h50</span><span class="d">História real de resultado</span></div>
+      </div>
+      <p class="note">Melhor dia natural da loja</p>
+    </div>
+
+    <div class="dcard s1">
+      <div class="hd"><p class="dt">03/08</p><p class="wd">Segunda</p><p class="fs">Aquecimento</p></div>
+      <div class="bd">
+        <div class="row"><span class="h">08h45</span><span class="d">Save the date, faltam 5 dias</span></div>
+        <div class="row"><span class="h">12h45</span><span class="d">Por que o protocolo é de 90 ou 180 dias</span></div>
+        <div class="row"><span class="h">15h00</span><span class="d">Convite para o grupo VIP</span></div>
+        <div class="row"><span class="h">19h50</span><span class="d">O que tem dentro do comprimido</span></div>
+      </div>
+    </div>
+
+    <div class="dcard s1">
+      <div class="hd"><p class="dt">04/08</p><p class="wd">Terça</p><p class="fs">Fecha o VIP</p></div>
+      <div class="bd">
+        <div class="row"><span class="h">08h45</span><span class="d">Amanhã o VIP compra primeiro</span></div>
+        <div class="row"><span class="h">12h45</span><span class="d">Último dia para entrar no grupo</span></div>
+        <div class="row"><span class="h">15h00</span><span class="d">Lote do VIP com vagas contadas</span></div>
+        <div class="row"><span class="h">19h50</span><span class="d">A captação encerra às 23h59</span></div>
+      </div>
+    </div>
+
+    <div class="dcard s2">
+      <div class="hd"><p class="dt">05/08</p><p class="wd">Quarta</p><p class="fs">VIP abre</p></div>
+      <div class="bd">
+        <div class="row hot"><span class="h">08h45</span><span class="d">Pré-venda VIP no ar</span></div>
+        <div class="row"><span class="h">12h45</span><span class="d">O ciclo completo por R$1,54 por dia</span></div>
+        <div class="row"><span class="h">15h00</span><span class="d">A escada de preço completa</span></div>
+        <div class="row"><span class="h">19h50</span><span class="d">O preço do VIP acaba amanhã</span></div>
+      </div>
+      <p class="note">Pior dia da loja, não esperar volume</p>
+    </div>
+
+    <div class="dcard s2">
+      <div class="hd"><p class="dt">06/08</p><p class="wd">Quinta</p><p class="fs">VIP e live</p></div>
+      <div class="bd">
+        <div class="row"><span class="h">08h45</span><span class="d">Último dia do preço antecipado</span></div>
+        <div class="row hot"><span class="h">12h45</span><span class="d">Anúncio da live e do sorteio</span></div>
+        <div class="row"><span class="h">15h00</span><span class="d">Protocolo de 180 dias</span></div>
+        <div class="row"><span class="h">19h50</span><span class="d">O VIP encerra às 23h59</span></div>
+      </div>
+    </div>
+
+    <div class="dcard s2">
+      <div class="hd"><p class="dt">07/08</p><p class="wd">Sexta</p><p class="fs">Véspera</p></div>
+      <div class="bd">
+        <div class="row"><span class="h">08h45</span><span class="d">É amanhã</span></div>
+        <div class="row"><span class="h">12h45</span><span class="d">Como funciona a live e o sorteio</span></div>
+        <div class="row"><span class="h">15h00</span><span class="d">Os preços de amanhã, monte seu carrinho</span></div>
+        <div class="row"><span class="h">19h50</span><span class="d">Abre à meia-noite</span></div>
+      </div>
+      <p class="note">Sem abrir o preço da campanha</p>
+    </div>
+
+    <div class="dcard s3">
+      <div class="hd"><p class="dt">08/08</p><p class="wd">Sábado</p><p class="fs">Dia D</p></div>
+      <div class="bd">
+        <div class="row hot"><span class="h">00h01</span><span class="d">Oferta no ar, cupom ativo</span></div>
+        <div class="row"><span class="h">00h05</span><span class="d">O 08.08 começou</span></div>
+        <div class="row hot"><span class="h">08h00</span><span class="d">Peça principal, alimenta as 09h</span></div>
+        <div class="row"><span class="h">10h30</span><span class="d">Ciclo completo por R$1,54 por dia</span></div>
+        <div class="row"><span class="h">12h45</span><span class="d">Prova social</span></div>
+        <div class="row"><span class="h">14h30</span><span class="d">Começa em 30 minutos</span></div>
+        <div class="row hot"><span class="h">15h00</span><span class="d">Live com a Dra. Julia</span></div>
+        <div class="row hot"><span class="h">17h05</span><span class="d">Pós-live, cupom e sorteio</span></div>
+        <div class="row"><span class="h">19h50</span><span class="d">Faltam 4 horas</span></div>
+        <div class="row"><span class="h">21h45</span><span class="d">Últimas duas horas</span></div>
+      </div>
+    </div>
+
+    <div class="dcard s3">
+      <div class="hd"><p class="dt">09/08</p><p class="wd">Domingo</p><p class="fs">Segundo dia</p></div>
+      <div class="bd">
+        <div class="row hot"><span class="h">09h00</span><span class="d">Reabrimos por 24 horas, mesmo preço</span></div>
+        <div class="row"><span class="h">10h30</span><span class="d">Para quem ficou de fora</span></div>
+        <div class="row"><span class="h">12h45</span><span class="d">Ciclo completo por R$1,54 por dia</span></div>
+        <div class="row"><span class="h">15h00</span><span class="d">Resultado do sorteio</span></div>
+        <div class="row"><span class="h">19h50</span><span class="d">Últimas horas</span></div>
+        <div class="row"><span class="h">22h00</span><span class="d">Encerra às 23h59</span></div>
+      </div>
+      <p class="note">Frete grátis e kit seguem valendo</p>
+    </div>
+
+    <div class="dcard">
+      <div class="hd" style="background:var(--board);border-bottom:1px solid var(--rule)"><p class="dt">10/08</p><p class="wd">Segunda</p><p class="fs">Normal</p></div>
+      <div class="bd">
+        <div class="row"><span class="h">Dia todo</span><span class="d">Oferta padrão e verba de base, sem corte</span></div>
+      </div>
+      <p class="note">Em julho o terceiro dia já estava normalizado</p>
+    </div>
+  </div>
+</section>
+
+<!-- CAPTAÇÃO E LIVE -->
+<section class="panel" role="tabpanel" id="p-captacao" aria-labelledby="t-captacao" hidden>
+  <h2>Captação, sorteios e a live</h2>
+  <p class="sub">Um lead do grupo custa uma fração de uma venda de aquisição e converte muito mais. A lista é o ativo da campanha, não o anúncio.</p>
+
+  <h3>Cinco fontes de lead, da mais barata para a mais cara</h3>
+  <div class="grid g3">
+    <div class="box sand"><p class="t">Custo zero</p><h4>Base própria</h4><p>Os disparos de 01 a 04/08 convidam para o grupo. A fonte mais barata e mais quente.</p></div>
+    <div class="box sand"><p class="t">Custo zero</p><h4>Pop-up do site</h4><p>Trocar o pop-up atual pela promessa do 08.08 durante o aquecimento.</p></div>
+    <div class="box sand"><p class="t">Custo zero</p><h4>Orgânico</h4><p>Link na bio e stories diários com a contagem.</p></div>
+    <div class="box accent"><p class="t">Custo zero</p><h4>Carrinho abandonado</h4><p>Nos dias 01 a 04, quem abandona recebe convite para o VIP em vez de cupom. Troca uma venda menor hoje por um pedido maior no dia 05.</p></div>
+    <div class="box"><p class="t">Verba própria</p><h4>Mídia paga</h4><p>Conjunto isolado apontando para a página de captação. Roda de 01 a 04 e corta no dia 04.</p></div>
+    <div class="box wine"><p class="t">A conta</p><h4>Mil leads valem R$13 mil</h4><p>A cada mil pessoas no grupo, 6% de conversão na pré-venda são 60 pedidos, faturados antes do dia D começar.</p></div>
+  </div>
+
+  <h3>A Graciele precisa de plano próprio</h3>
+  <p>Entre 01 e 12 de julho o cupom dela gerou <strong>298 pedidos e R$66.971</strong>, um quarto de toda a receita do período. No dia da ressaca foram 46 pedidos, quase 30% do dia. É o maior canal isolado da operação e não estava em nenhuma parte do plano. O mínimo é alinhar conteúdo na semana, presença na live de sábado e reforço no domingo.</p>
+
+  <h3>Três sorteios, não um</h3>
+  <div class="grid g3">
+    <div class="box sand"><p class="t">Encerra 04/08</p><h4>Captação</h4><p>Um kit completo entre quem entrar no grupo VIP até dia 04. Dá motivo para o disparo de captação e acelera a lista.</p></div>
+    <div class="box dark"><p class="t">08/08, 15h</p><h4>Live</h4><p>O secador. Todo pedido do dia concorre, e quem compra entre 15h e 17h concorre em dobro.</p></div>
+    <div class="box dark"><p class="t">09/08</p><h4>Segundo dia</h4><p>Entre todos os pedidos do fim de semana, anunciado na segunda. Dá motivo para comprar no domingo.</p></div>
+  </div>
+  <p><strong>Por que a regra da live é dupla:</strong> a janela dela vale um quarto das vendas do dia, então quem compra ao vivo precisa ser premiado de verdade. Ao mesmo tempo, o dia inteiro concorre para que a manhã, que vale 28% das vendas do sábado, não tenha motivo para esperar a tarde.</p>
+
+  <h3>Dez formas de extrair mais da live</h3>
+  <p>Em julho ela vendeu um quarto do dia praticamente sozinha, sem cupom próprio e sem nada que fizesse a sala comprar durante a transmissão. É a parte da campanha com mais folga para crescer.</p>
+  <div class="grid g3">
+    <div class="box wine"><h4>Bônus por quantidade</h4><p>Os primeiros 50 pedidos durante a live levam um brinde extra. Urgência real sem baratear o preço.</p></div>
+    <div class="box wine"><h4>Pedidos na tela ao vivo</h4><p>Primeiro nome e cidade de cada pedido entrando, alimentado pela loja em tempo real. A prova social mais forte que existe, a custo zero.</p></div>
+    <div class="box wine"><h4>Meta coletiva</h4><p>Contador na tela: ao bater X pedidos, todo mundo que comprou leva um brinde a mais. Vira torcida.</p></div>
+    <div class="box"><h4>Sorteio a cada 30 minutos</h4><p>Três sorteios ao longo da transmissão, cada um entre quem comprou naquela janela.</p></div>
+    <div class="box"><h4>Graciele dentro da live</h4><p>Quinze minutos dela enchem a sala com o público mais quente da operação.</p></div>
+    <div class="box"><h4>Oferta a cada 15 minutos</h4><p>Quem entra no meio nunca ouviu o preço. Roteiro em blocos, com cupom e link retomados.</p></div>
+    <div class="box"><h4>Bloco de objeções</h4><p>As cinco objeções reais respondidas ao vivo. É o que a live faz melhor que qualquer anúncio.</p></div>
+    <div class="box"><h4>Não encerrar no horário</h4><p>Se os pedidos ainda estiverem entrando, estica 15 ou 20 minutos. Dá para ver em tempo real.</p></div>
+    <div class="box"><h4>O replay continua vendendo</h4><p>O cupom vale até meia-noite, então a gravação vende por mais sete horas. Fixar nos destaques.</p></div>
+  </div>
+</section>
+
+<!-- LPS -->
+<section class="panel" role="tabpanel" id="p-lps" aria-labelledby="t-lps" hidden>
+  <h2>Quatro páginas, sendo duas que já existem</h2>
+  <p class="sub">A página da ressaca de julho não é remendo, é um ativo que faturou R$31,8 mil num único dia. Ela fica, e a lista de trabalho encolhe.</p>
+
+  <div class="grid g2">
+    <div class="box sand"><p class="t">01 a 04/08 · já existe</p><h4>Captação do grupo VIP</h4><p>Muda a promessa e a data. Formulário levando ao grupo.</p></div>
+    <div class="box dark"><p class="t">05 a 08/08 · nova</p><h4>Página 08.08</h4><p>Serve a pré-venda VIP e o dia D, mudando a barra de urgência e a escada conforme o cupom do link.</p></div>
+    <div class="box dark"><p class="t">09/08 · já existe</p><h4>Página do segundo dia</h4><p>É a da ressaca de julho. Atualizar data e copy, manter a mecânica que fez 161 pedidos.</p></div>
+    <div class="box"><p class="t">período todo · já existe</p><h4>Recuperação</h4><p>Página de carrinho com a copy do 08.08 e link com desconto aplicado.</p></div>
+  </div>
+
+  <h3>O que a página do 08.08 precisa ter</h3>
+  <ul>
+    <li><strong>Header sem link de fuga.</strong> Nada de menu que leve para fora da oferta.</li>
+    <li><strong>Barra de urgência com contagem</strong>, que recolhe quando a oferta aparece na tela.</li>
+    <li><strong>Os três degraus lado a lado</strong>, com o de 180 dias em destaque.</li>
+    <li><strong>Carrinho interno.</strong> Só o passo final vai para o checkout.</li>
+    <li><strong>Prova social e garantia antes da oferta</strong> para tráfego frio, e depois da oferta para base própria.</li>
+    <li><strong>Nenhuma imagem vinda de fonte externa</strong> que possa quebrar na publicação.</li>
+  </ul>
+
+  <h3>Qual versão para qual público</h3>
+  <p>As versões mais editoriais e discretas convertem cerca de metade das versões diretas e coloridas em tráfego frio. No dia D, <strong>tráfego frio vai para a versão direta</strong>, e base própria e remarketing podem ir para a versão mais editorial.</p>
+
+  <h3>Prazos</h3>
+  <div class="grid g4">
+    <div class="box"><p class="t">Até 01/08</p><p class="c" style="margin-top:0;color:var(--ink)">Página de captação no ar com a promessa do 08.08</p></div>
+    <div class="box"><p class="t">Até 04/08</p><p class="c" style="margin-top:0;color:var(--ink)">Cupons criados e testados no celular com cache limpo</p></div>
+    <div class="box accent"><p class="t">Até 06/08</p><p class="c" style="margin-top:0;color:var(--ink)">Página 08.08 em teste, com o link de desconto verificado</p></div>
+    <div class="box"><p class="t">Até 07/08</p><p class="c" style="margin-top:0;color:var(--ink)">Página do segundo dia, recuperação e regulamento do sorteio</p></div>
+  </div>
+</section>
+
+<!-- MÍDIA E DECISÕES -->
+<section class="panel" role="tabpanel" id="p-midia" aria-labelledby="t-midia" hidden>
+  <h2>Verba, metas e decisões</h2>
+  <p class="sub">Em julho o dia D rodou com apenas 38% a mais de verba e entregou o melhor custo por venda do mês. Havia espaço para gastar bem mais no mesmo custo.</p>
+
+  <h3>Verba do dia 08, cerca de R$7.400</h3>
+  <div class="bars">
+    <div class="bar"><span class="lb" style="width:auto">Evergreen</span><span class="tr"><span class="fl" style="width:100%"></span></span><span class="vl">2.700</span></div>
+    <div class="bar"><span class="lb">Graciele</span><span class="tr"><span class="fl" style="width:51.9%"></span></span><span class="vl">1.400</span></div>
+    <div class="bar"><span class="lb">UGC</span><span class="tr"><span class="fl" style="width:33.3%"></span></span><span class="vl">900</span></div>
+    <div class="bar pk"><span class="lb">Live</span><span class="tr"><span class="fl" style="width:33.3%"></span></span><span class="vl">900</span></div>
+    <div class="bar pk"><span class="lb">Rmkt</span><span class="tr"><span class="fl" style="width:29.6%"></span></span><span class="vl">800</span></div>
+    <div class="bar"><span class="lb">Est. 30+</span><span class="tr"><span class="fl" style="width:25.9%"></span></span><span class="vl">700</span></div>
+    <div class="legend"><span><i style="background:var(--bar-peak)"></i>as duas linhas que sobem em relação a julho</span></div>
+  </div>
+  <p>Verba equivalente no domingo, que é o melhor dia da semana e o segundo dia da campanha. <strong>A verba da live sobe em vez de encolher</strong>: ela parece cara quando julgada por retorno atribuído, que é justamente a métrica que não funciona nesse caso.</p>
+
+  <h3>Metas</h3>
+  <div class="grid g3">
+    <div class="box"><p class="t">Dia D</p><p class="n">250-280</p><p class="c">julho fez 240 · R$53 a 59 mil</p></div>
+    <div class="box accent"><p class="t">Segundo dia</p><p class="n">180-205</p><p class="c">julho fez 161 · R$36 a 41 mil</p></div>
+    <div class="box dark"><p class="t">Somados</p><p class="n">430-485</p><p class="c">julho fez 401 · R$89 a 100 mil</p></div>
+  </div>
+  <p>Metas modestas de propósito. Julho já performou bem, então o ganho vem de três lugares: abrir à meia-noite, dar mecanismo de venda à live e ter o segundo dia caindo no melhor dia da semana em vez do pior.</p>
+
+  <h3>O que precisa da sua aprovação</h3>
+  <div class="grid" style="gap:10px">
+    <div class="ask"><span class="w">Até 30/07</span><div><h4>A escada de preços</h4><p>Confirmar os três degraus de 42%, 47% e 54%, e que o domingo mantém os mesmos preços e a oferta padrão completa.</p></div></div>
+    <div class="ask"><span class="w">Até 30/07</span><div><h4>Os dois brindes exclusivos</h4><p>Um item só do VIP e um item só do dia 08, diferentes do kit padrão. São eles que sustentam comprar antes, já que o preço é o mesmo nos três momentos.</p></div></div>
+    <div class="ask"><span class="w">Até 30/07</span><div><h4>O cupom da live</h4><p>Definir o mecanismo real dele. Em julho a live vendeu um quarto do dia com um cupom que era prêmio de 100%.</p></div></div>
+    <div class="ask"><span class="w">Até 31/07</span><div><h4>A verba dos dois dias</h4><p>Cerca de R$7.400 no sábado e valor equivalente no domingo, com o remarketing de checkout saindo de R$200 para R$800.</p></div></div>
+    <div class="ask"><span class="w">Até 01/08</span><div><h4>O alinhamento com a Graciele</h4><p>Um quarto da receita passa pelo canal dela. Conteúdo na semana, presença na live e reforço no domingo.</p></div></div>
+    <div class="ask"><span class="w">Até 04/08</span><div><h4>Os quatro cupons na Shopify</h4><p>Criados e testados, sem combinação entre eles e com o desconto entregue por link.</p></div></div>
+    <div class="ask"><span class="w">Até 06/08</span><div><h4>Os prêmios dos três sorteios</h4><p>Confirmar kit, secador e o prêmio do segundo dia, e liberar o regulamento para publicação.</p></div></div>
+  </div>
+
+  <div class="foot">
+    <p>Fonte: relatório de pedidos da loja, 4.823 pedidos reais entre 31/05 e 25/07/2026, com recorte hora a hora dos dias 07/07, 08/07 e 21/07. Pedidos de teste e cancelados excluídos. Os dados de mídia aparecem apenas quando comparados ao real, para mostrar a diferença de atribuição.</p>
+    <p>Documento de planejamento interno · NHV · julho de 2026</p>
+  </div>
+</section>
+
+</div>
+
+<script>
+(function(){
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function select(tab, focus){
+    tabs.forEach(function(t){
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById(t.getAttribute('aria-controls'));
+      if(panel){ panel.hidden = !on; }
+    });
+    if(focus){ tab.focus(); }
+    window.scrollTo({top:0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+  }
+  tabs.forEach(function(tab, i){
+    tab.addEventListener('click', function(){ select(tab, false); });
+    tab.addEventListener('keydown', function(e){
+      var n = null;
+      if(e.key === 'ArrowRight'){ n = tabs[(i+1) % tabs.length]; }
+      else if(e.key === 'ArrowLeft'){ n = tabs[(i-1+tabs.length) % tabs.length]; }
+      else if(e.key === 'Home'){ n = tabs[0]; }
+      else if(e.key === 'End'){ n = tabs[tabs.length-1]; }
+      if(n){ e.preventDefault(); select(n, true); }
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
